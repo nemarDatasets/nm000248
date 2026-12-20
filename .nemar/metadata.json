@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "BigP3BCI Study L — 6x6 multi-paradigm (11 ALS subjects)",
-  "description": "EEG recordings from 11 participants with amyotrophic lateral sclerosis (ALS) performing a P300-based brain-computer interface speller task on a 6x6 character grid with multiple stimulus paradigms. The data are Study L of the larger bigP3BCI collection (about 267 subjects across 20 studies). They are provided as a BIDS derivative with HED event annotations, with target and non-target flash events labeled for P300 detection.",
-  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier from 16 channels at 256 Hz, using a standard 10-20 montage. The line frequency was 60 Hz. Participants used a visual P300 speller with online feedback in a laboratory. Each participant completed one session with a calibration-then-test design. Events are Target and NonTarget flashes.",
+  "description": "This dataset contains 16-channel EEG recordings from 11 participants with amyotrophic lateral sclerosis (ALS), collected during a P300-based brain-computer interface speller task using a 6x6 character grid with multiple stimulus paradigms. It is Study L of the larger bigP3BCI collection and is distributed as a BIDS derivative with HED-annotated Target and NonTarget events. Data were converted using MOABB.",
+  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier at 256 Hz from 16 channels in a standard 10-20 montage. Participants performed a P300 speller task with online feedback in a laboratory setting, using a calibration-then-test scheme. Epochs span 0 to 1.0 s after stimulus onset, labeled Target or NonTarget.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -39,10 +39,17 @@
     {
       "term": "Amyotrophic Lateral Sclerosis",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
     },
     {
       "term": "event-related potentials"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -78,17 +85,19 @@
     "eeg"
   ],
   "sizes": [
-    "2.68 GB (661 files)"
+    "3.67 GB (1321 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "7cb0657ddff04df34c0fb700d074817a4e59066e25306f9ecb023e2bbf675189"
+  "source_hash": "89d735b18d1fa557c5dec17e7bb1ba181878e00360664f6927b4e40c97c67fa7"
 }
